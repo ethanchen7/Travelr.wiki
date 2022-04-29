@@ -30,3 +30,10 @@
 | imageUrl    | varchar  | not null |
 | favoriteCount | integer | default 0, not null |
 | tags | array | default [], not null |
+
+### **`favorite`**
+| column name | data type | details |
+| ----------- | --------- | ------- |
+| id          | integer   | pk, not null |
+| userId      | integer   | fk, references (user.id) |
+| imageId      | integer   | fk, references (image.id) |
