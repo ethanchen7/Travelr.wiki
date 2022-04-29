@@ -11,6 +11,7 @@
 * Users are able to classify the images into tags
 * Images, when clicked on lead to image pages or "posts", with comments
 * Images have a favorite count that tracks how many users have favorited that image
+* Images can be deleted by the user that uploaded it
 
 ## 3. Profile
 * A page that holds all of the images of that user
