@@ -37,3 +37,12 @@
 | id          | integer   | pk, not null |
 | userId      | integer   | fk, references (user.id) |
 | imageId      | integer   | fk, references (image.id) |
+
+### **`comment`**
+| column name | data type | details |
+| ----------- | --------- | ------- |
+| id          | integer   | pk, not null |
+| userId      | integer   | fk, references (user.id) |
+| imageId      | integer   | fk, references (image.id) |
+| commenterId | integer | fk, references (user.id) |
+| text | varchar | not null |
