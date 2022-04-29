@@ -1,5 +1,3 @@
-# Travelr Features List
-
 ## 1. User Authentication
 * Users are able to register for an account
 * Users are able to log in through an existing account
