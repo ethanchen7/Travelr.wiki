@@ -2,8 +2,8 @@
 | column name | data type | details |
 | ----------- | --------- | ------- |
 | id          | integer   | pk, not null |
-| email       | varchar (100)     | unique, not null |
-| userName    | varchar(30)    | unique, not null |
+| userName    | varchar(4, 30)    | unique, not null |
+| email       | varchar (3, 256)     | unique, not null |
 | hashedPassword    | varchar  | not null |
 | createdAt    | timestamp  | not null |
 | updatedAt    | timestamp  | not null |
