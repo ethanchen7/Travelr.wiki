@@ -48,7 +48,6 @@
 | id          | integer   | pk, not null |
 | userId      | integer   | fk, references (user.id) |
 | imageId      | integer   | fk, references (image.id) |
-| commenterId | integer | fk, references (user.id) |
 | text | varchar | not null |
 | createdAt    | timestamp  | not null |
 | updatedAt    | timestamp  | not null |
