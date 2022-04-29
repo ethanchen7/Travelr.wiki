@@ -46,3 +46,6 @@
 | imageId      | integer   | fk, references (image.id) |
 | commenterId | integer | fk, references (user.id) |
 | text | varchar | not null |
+
+![travelrdb](https://user-images.githubusercontent.com/60331384/165999006-dbc60868-5503-48a3-b7cb-95b64cf298f3.png)
+
