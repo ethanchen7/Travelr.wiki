@@ -7,3 +7,17 @@
 | hashedPassword    | varchar  | not null |
 | createdAt    | timestamp  | not null |
 | updatedAt    | timestamp  | not null |
+
+### **`profile`**
+| column name | data type | details |
+| ----------- | --------- | ------- |
+| id          | integer   | pk, not null |
+| userId      | integer   | fk, references (user.id) |
+| fullName    | varchar  | |
+| profilePic    | varchar  | |
+| location    | varchar  |  |
+| favoriteDestination    | varchar  |  |
+| occupation    | varchar  |  |
+| bio    | varchar  |  |
+| createdAt    | timestamp  | not null |
+| updatedAt    | timestamp  | not null |
