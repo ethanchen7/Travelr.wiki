@@ -21,3 +21,12 @@
 | bio    | varchar  |  |
 | createdAt    | timestamp  | not null |
 | updatedAt    | timestamp  | not null |
+
+### **`image`**
+| column name | data type | details |
+| ----------- | --------- | ------- |
+| id          | integer   | pk, not null |
+| userId      | integer   | fk, references (user.id) |
+| imageUrl    | varchar  | not null |
+| favoriteCount | integer | default 0, not null |
+| tags | array | default [], not null |
