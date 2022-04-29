@@ -8,32 +8,28 @@
 
 ## 2. Images
 * Users are able to upload their own images
-* Users are able to classify the images into albums and tags
+* Users are able to classify the images into tags
 * Images, when clicked on lead to image pages or "posts", with comments
 * Images have a favorite count that tracks how many users have favorited that image
 
-## 3. Albums
-* Users are able to classify their images into albums
-* Users can view their albums on their profile
-
-## 4. Profile
-* A page that holds all of the images and albums of that user
+## 3. Profile
+* A page that holds all of the images of that user
 * Profiles contain descriptions of the user, which can be edited by that user
-* Users can view their own images and albums saved on their "profile"
+* Users can view their own images saved on their "profile"
 * Users can view other users profiles
 
-## 5. Favorites
+## 4. Favorites
 * Users can favorite an image from another user
 * Favorited images are saved under their favorites category
 
-## 6. Comments
+## 5. Comments
 * Users can leave comments on images
 * Users can delete comments they've left on images
 * Comments show up on the images once you are redirected to the image.
 
-## 7. Tags
+## 6. Tags
 * Users can set tags for the location the image relates to
 * Tags show up on the images as you hover over them
 
-## 8. Search
+## 7. Search
 * Users can search for images by tags
